@@ -8,5 +8,17 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Title.unity
     guid: 8881fdc5c4322fc4a941ec972cf81714
+  - enabled: 1
+    path: Assets/Scenes/city.unity
+    guid: fc2d7e3e13f0f0e45bb2eff9399f3471
+  - enabled: 1
+    path: Assets/Scenes/dogpaddle.unity
+    guid: c0bc8e9a5472119489dcd8b1f862b436
+  - enabled: 1
+    path: Assets/Scenes/dragngo.unity
+    guid: 0c7466391bde05244994eca0a25bd8ca
+  - enabled: 1
+    path: Assets/Scenes/spline.unity
+    guid: 94ad5df95aa8dbe43ab34d6f5faf5366
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
