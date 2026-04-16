@@ -1,0 +1,12 @@
+fileFormatVersion: 2
+guid: 119813a326b82de4bab9bdb05afb4e27
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - fingerPrefab: {fileID: 7496459528067179158, guid: 40145aceeb1684443928d3c0044b634e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
